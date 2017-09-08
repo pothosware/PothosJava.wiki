@@ -8,6 +8,6 @@ The Pothos Java toolkit is a component of the `Pothos data-flow framework`_.
 This toolkit adds Java language bindings to Pothos.
 
 * Browse the code: https://github.com/pothosware/pothos-java
-* View the issues: https://github.com/pothosware/pothos-java/issues
+* View the issues: https://github.com/pothosware/PothosJava/issues
 
-.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
+.. _`Pothos data-flow framework`: https://github.com/pothosware/PothosCore/wiki
